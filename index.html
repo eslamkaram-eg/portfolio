@@ -28,6 +28,7 @@
   .tag { display:inline-block; font-size:12px; color:var(--mut); border:1px solid var(--line);
          border-radius:999px; padding:2px 9px; margin-bottom:9px; }
   footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--line); color:var(--mut); font-size:14px; }
+.portfolio-contact{display:inline-block;margin-top:10px;padding:8px 14px;border:1px solid #8ea9bb;border-radius:6px;line-height:1.4;text-decoration:none;font-weight:700}.portfolio-contact:hover,.portfolio-contact:focus-visible{outline:2px solid #2c6983;outline-offset:3px}
 </style>
 </head>
 <body>
@@ -35,7 +36,7 @@
   <header>
     <h1>Eslam Karam</h1>
     <p class="role">Video editing and post, Arabic and English subtitling, channel production.</p>
-    <div class="contact"><a href="mailto:jamesronaldo4711@gmail.com">jamesronaldo4711@gmail.com</a> &middot; Egypt &mdash; remote (EET, UTC+2)</div>
+    <p><a class="portfolio-contact" href="https://www.twine.net/eslamkaram">Contact via Twine</a></p>
   </header>
 
   <p>I cut and deliver video end to end: edit, sound, titles, captions and the final file in the specs each platform wants. I work in Arabic and English, and I treat captions as a measured part of the edit rather than an afterthought.</p>
@@ -49,7 +50,8 @@
   </ul>
 
   <h2>Work</h2>
-  <p><a href="youtube-channels.html">YouTube channel production</a></p>
+<ul class="portfolio-specialties"><li><a href="./video-motion.html">Video editing and motion</a></li><li><a href="./software-qa.html">Software QA</a></li><li><a href="./n8n-automation.html">n8n automation</a></li><li><a href="./youtube-channels.html">YouTube channel production</a></li><li><a href="./visual-design.html">Visual design</a></li></ul>
+  
 
   <div class="item">
     <span class="tag">Video &middot; full post</span>
@@ -67,12 +69,6 @@
     <span class="tag">Tooling &middot; captions</span>
     <h3>Caption compliance checker, Arabic and English</h3>
     <p>An API that reads an SRT or VTT file and returns the violations per cue: line length, reading speed, punctuation direction, and mixed-direction runs where Latin words or digits flip inside an Arabic line. It carries its own Arabic profile (35 characters per line, RTL marks stripped before measuring) instead of a generic one.</p>
-  </div>
-
-  <div class="item">
-    <span class="tag">Web &middot; build</span>
-    <h3><a href="https://eslamkaram-eg.github.io/">Arabic news portal with sourced items</a></h3>
-    <p>A news site where every item carries its source link, plus a page of browser-only calculators that need no sign-up and send no data anywhere. Hand-built and deployed on GitHub Pages.</p>
   </div>
 
   <h2>Certifications</h2>
@@ -95,10 +91,6 @@
   <h2>Tools</h2>
   <p>ffmpeg, scripted editing and render pipelines in Python, HTML/CSS/JS. Cuts, pacing and sound decisions are made by hand; the render, caption and QC passes run as scripts. Arabic (native) and English (professional working level).</p>
 
-  <footer>
-    Available for contract and freelance work, remote. Write to
-    <a href="mailto:jamesronaldo4711@gmail.com">jamesronaldo4711@gmail.com</a>.
-  </footer>
-</div>
+  </div>
 </body>
 </html>
